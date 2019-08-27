@@ -14,7 +14,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`location  `      | string    | not null, indexed, unique
+`location  `      | string    | not null, 
+`name      `      | string    | not null, indexed, unique
 `max_capacity`    | integer   | not null
 `daily_cost   `   | integer   | not null
 `check_in_time`   | datetime  | not null
