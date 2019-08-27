@@ -10,14 +10,16 @@ entities: {
   spots: {
     1: {
       id: 1,
-      location: 'Lakeside Cabin',
+      name: 'Lakeside Cabin'
+      location: 'Denver',
       maxCapcity: 4,
       dailyCost: 100,
       availability: true
     },
     2: {
       id: 2,
-      location: 'Muir Wood Camping',
+      name: 'Muir Wood Camping
+      location: 'SF',
       maxCapcity: 6,
       dailyCost: 150,
       availability: true
