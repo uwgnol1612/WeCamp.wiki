@@ -24,8 +24,8 @@ entities: {
     }
   },
   bookings: {
-  	1: {
-    	id: 1,
+    1: {
+      id: 1,
       userId: 3,
       spotId: 1,
       guestNum: 4,
@@ -58,18 +58,18 @@ entities: {
       }
   },
   ui: {
-    loading: true/false
+      loading: true/false
   },
   errors: {
 
-    userErrors: [],
-		sessionErrors: [],
-		bookingErrors: [],
-    reviewErrors: [],
+      userErrors: [],
+      sessionErrors: [],
+      bookingErrors: [],
+      reviewErrors: [],
 
   },
   session: {
-    currentUserId: 2
+      currentUserId: 2
   }
 }
 }
