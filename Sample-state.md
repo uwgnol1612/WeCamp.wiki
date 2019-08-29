@@ -13,7 +13,7 @@ entities: {
     1: {
       id: 1,
       name: 'Lakeside Cabin'
-      imageUrls: ["www.sample.com/image1", "www.sample.com/image2"]
+      imageUrls: ['www.sample.com/image1', 'www.sample.com/image2']
       location: 'Denver',
       maxCapcity: 4,
       dailyCost: 100,
@@ -21,8 +21,8 @@ entities: {
     },
     2: {
       id: 2,
-      name: 'Muir Wood Camping
-      imageUrls: ["www.sample.com/image3", "www.sample.com/image4"] 
+      name: 'Muir Wood Camping'
+      imageUrls: ['www.sample.com/image3', 'www.sample.com/image4'] 
       location: 'SF',
       maxCapcity: 6,
       dailyCost: 150,
