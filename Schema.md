@@ -6,8 +6,6 @@ column name     | data type | details
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 `email`           | string    | not null, indexed, unique
-`booking_id`      | integer   |  
-`review_id`       | integer   |
 
 
 ## `spots`
@@ -21,6 +19,7 @@ column name     | data type | details
 `check_in_time`   | datetime  | not null
 `check_out_time`  | datetime  | not null 
 `availability`    | boolean   | not null
+`owner_id  `      | integer   | not null, indexed, foreign key
 
 
 ## `bookings`
