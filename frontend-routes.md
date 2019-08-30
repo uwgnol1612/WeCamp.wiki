@@ -30,10 +30,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ReviewIndex`
     * `ReviewIndexItem`
 
-* `/spots/:spotId`/reviews/:reviewId/edit
+* `/spots/:spotId`/reviews/:reviewId/edit`
   * `ReviewForm`
 
-* `/spots/:spotId`/reviews/:reviewId/new
+* `/spots/:spotId`/reviews/:reviewId/new`
   * `ReviewForm`
 
 * `/spots`
