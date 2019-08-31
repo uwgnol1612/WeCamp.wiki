@@ -11,6 +11,7 @@ WeCamp, a HipCamp clone, is a web application that allows users to search, brows
 
 ### 3. Spots
 * Users can view a list spots
+* Each spot has its host profile, pictures, and features
 
 ### 4. Bookings
 * Logged in users can make reservations
