@@ -64,14 +64,18 @@ entities: {
       }
   },
   ui: {
-      loading: true/false
+      modal: null
+      filters: {group_size: 1, campfire: false, pets_allow: false}
+      mapBounds: {
+      northEast: {lat: 40.840161781902154, lng: -73.7337080854187}
+      southWest: {lat: 40.66297217190065, lng: -74.2341439145813}
+      }
   },
   errors: {
-
       userErrors: [],
       sessionErrors: [],
       bookingErrors: [],
-      reviewErrors: [],
+      reviewErrors: []
 
   },
   session: {
