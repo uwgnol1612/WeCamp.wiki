@@ -24,3 +24,5 @@ WeCamp, a HipCamp clone, is a web application that allows users to search, brows
 * Users can view reviews associated with the spot
 * Logged in users can create, edit and delete reviews
 
+### 7. Production README
+
