@@ -2,7 +2,7 @@ Welcome to the WeCamp wiki!
 
 # WeCamp Design Documents
 
-[WeCamp Live]()
+[WeCamp Live](https://we--camp.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
